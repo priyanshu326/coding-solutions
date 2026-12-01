@@ -4,8 +4,7 @@
 
 ## Problem
 
-Given a number  **n**, determine whether it is a  **prime number**  or not.
- **Note:**  A prime number is a number greater than 1 that has no positive divisors other than 1 and itself.
+Given a number  **n**, find if it is a prime number or not.
 
 **Examples :
 **
@@ -33,15 +32,15 @@ Explanation: 1 has only one divisor (1 itself), which is not sufficient for it t
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-12T12:50:37.094Z  
+**Submitted:** 2026-12-01T08:44:31.711Z  
 
 ```cpp
 class Solution {
   public:
     bool isPrime(int n) {
         // code here
-        int count =0;
-        for (int i=1;i<=n;i++)
+        int count = 0;
+        for (int i = 1;i<=n;i++)
         {
             if (n%i==0)
             {
@@ -49,7 +48,7 @@ class Solution {
             }
         }
         
-        if (count==2)
+        if (count == 2)
         {
             return true;
         }
