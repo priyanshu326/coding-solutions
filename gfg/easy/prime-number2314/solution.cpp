@@ -2,8 +2,8 @@ class Solution {
   public:
     bool isPrime(int n) {
         // code here
-        int count =0;
-        for (int i=1;i<=n;i++)
+        int count = 0;
+        for (int i = 1;i<=n;i++)
         {
             if (n%i==0)
             {
@@ -11,7 +11,7 @@ class Solution {
             }
         }
         
-        if (count==2)
+        if (count == 2)
         {
             return true;
         }
