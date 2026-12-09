@@ -17,6 +17,8 @@ Return  *the array `ans`.* Answers within `10-5` of the actual answer will be ac
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -44,9 +46,9 @@ Explanation: Temperature at 122.11 Celsius converted in Kelvin is 395.26 and con
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.3 MB (beats 47.71%)  
-**Submitted:** 2026-10-12T13:02:58.070Z  
+**Runtime:** 1 ms (beats 8.12%)  
+**Memory:** 8.2 MB (beats 58.24%)  
+**Submitted:** 2026-12-09T05:50:23.146Z  
 
 ```cpp
 class Solution {
