@@ -32,7 +32,7 @@ Explanation: 1 has only one divisor (1 itself), which is not sufficient for it t
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T08:44:56.133Z  
+**Submitted:** 2026-12-09T05:52:08.756Z  
 
 ```cpp
 class Solution {
