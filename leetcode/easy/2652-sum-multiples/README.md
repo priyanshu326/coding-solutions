@@ -48,9 +48,9 @@ Explanation: Numbers in the range [1, 9] that are divisible by 3, 5, or 7 are 3,
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
+**Runtime:** 2 ms (beats 25.22%)  
 **Memory:** 8.4 MB (beats 56.53%)  
-**Submitted:** 2026-12-09T05:58:04.343Z  
+**Submitted:** 2026-12-09T06:06:01.736Z  
 
 ```cpp
 class Solution {
