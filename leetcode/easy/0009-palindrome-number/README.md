@@ -50,9 +50,9 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 7 ms (beats 47.87%)  
-**Memory:** 8.6 MB (beats 61.06%)  
-**Submitted:** 2026-12-01T09:25:11.611Z  
+**Runtime:** 3 ms (beats 92.00%)  
+**Memory:** 8.7 MB (beats 35.10%)  
+**Submitted:** 2026-12-09T05:48:58.071Z  
 
 ```cpp
 class Solution {
@@ -68,7 +68,14 @@ public:
             x /= 10;
         }
 
-        return temp == original;
+        if (temp == original)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 };
 ```
