@@ -38,8 +38,8 @@ Explanation: The smallest multiple of both 6 and 2 is 6. Note that a number is a
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.6 MB (beats 99.64%)  
-**Submitted:** 2026-12-01T11:51:53.766Z  
+**Memory:** 7.9 MB (beats 9.43%)  
+**Submitted:** 2026-12-09T06:09:56.384Z  
 
 ```cpp
 class Solution {
