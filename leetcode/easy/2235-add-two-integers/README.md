@@ -8,6 +8,8 @@ Given two integers `num1` and `num2`, return  *the  **sum**  of the two integers
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -36,8 +38,8 @@ Explanation: num1 + num2 = -6, so -6 is returned.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8 MB (beats 67.75%)  
-**Submitted:** 2026-10-12T12:41:15.988Z  
+**Memory:** 7.8 MB (beats 97.16%)  
+**Submitted:** 2026-12-09T05:49:55.110Z  
 
 ```cpp
 class Solution {
