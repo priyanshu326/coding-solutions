@@ -8,6 +8,8 @@ Given an integer number `n`, return the difference between the product of its di
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -41,9 +43,9 @@ Result = 32 - 11 = 21
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 0.57%)  
-**Memory:** 7.8 MB (beats 89.58%)  
-**Submitted:** 2026-10-12T12:47:53.089Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 7.7 MB (beats 93.92%)  
+**Submitted:** 2026-12-09T05:50:49.413Z  
 
 ```cpp
 class Solution {
