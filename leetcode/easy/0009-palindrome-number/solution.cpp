@@ -11,6 +11,13 @@ public:
             x /= 10;
         }
 
-        return temp == original;
+        if (temp == original)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 };
